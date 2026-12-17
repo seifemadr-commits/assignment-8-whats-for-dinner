@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What's For Dinner</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo"><i class="fa-solid fa-utensils"></i></div>
+        <div>
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+
+      <div class="header-icons">
+        <button title="Saved"><i class="fa-solid fa-bookmark"></i></button>
+        <button title="History"><i class="fa-solid fa-clock-rotate-left"></i></button>
+        <button title="Settings"><i class="fa-solid fa-gear"></i></button>
+        <img class="avatar" src="images/avatar.jpg" alt="User">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+
+      <div class="card-image">
+        <img id="mealImage" src="" alt="">
+
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <span id="mealRating"></span>
+          <small id="mealReviews"></small>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <i class="fa-solid fa-clock orange"></i>
+            <span>Prep Time</span>
+            <strong id="prepTime"></strong>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-fire-burner red"></i>
+            <span>Cook Time</span>
+            <strong id="cookTime"></strong>
+          </div>
+          <div class="stat">
+            <i class="fa-solid fa-users blue"></i>
+            <span>Servings</span>
+            <strong id="servings"></strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-body">
+        <div class="tags">
+          <span class="tag green" id="mealLevel"></span>
+          <span class="tag blue" id="mealCuisine"></span>
+        </div>
+
+        <div class="title-row">
+          <div>
+            <h2 id="mealName"></h2>
+            <p class="desc" id="mealDesc"></p>
+          </div>
+          <div class="actions">
+            <button id="saveBtn" title="Save"><i class="fa-solid fa-bookmark"></i></button>
+            <button title="Share"><i class="fa-solid fa-share-nodes"></i></button>
+          </div>
+        </div>
+
+        <div class="warning" id="warning">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <h4>Extended Preparation Time</h4>
+            <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="ingredients"><i class="fa-solid fa-list-check"></i> Ingredients</button>
+          <button class="tab" data-tab="instructions"><i class="fa-solid fa-book-open"></i> Instructions</button>
+          <button class="tab" data-tab="nutrition"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+          <button class="tab" data-tab="tips"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+        </div>
+
+        <div class="tab-content" id="tabContent"></div>
+
+        <div class="footer">
+          <button class="btn-random" id="randomBtn">
+            <i class="fa-solid fa-rotate"></i> Try Another Recipe
+          </button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
